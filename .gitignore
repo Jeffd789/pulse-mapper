@@ -1,0 +1,11 @@
+# Keep local profiles, captures, secrets, downloads and exports out by default.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/mapper.py
+!/palette.py
+!/wall.py
+!/test_mapper.py
+!/preview.png
